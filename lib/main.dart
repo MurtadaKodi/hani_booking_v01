@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart';
 import 'package:hani_booking_v01/pages/login_arabic.dart';
 import 'pages/login_page.dart';
 import 'pages/booking_page.dart';
@@ -7,8 +9,15 @@ import 'services/storage_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  
+  // تهيئة Firebase
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+  
   // تهيئة خدمة التخزين (ستقرأ/تنشئ ملف JSON عند الإقلاع)
   await StorageService.init();
+  
   runApp(BookingApp());
 }
 

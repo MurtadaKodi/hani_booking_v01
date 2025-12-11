@@ -45,6 +45,9 @@ dependencies:
   path_provider_windows: ^2.3.0
   android_path_provider: ^0.3.1
   html: ^0.15.6
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
   
 dev_dependencies:
   flutter_test:

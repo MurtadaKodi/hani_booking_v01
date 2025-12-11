@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642476399494",
+    "project_id": "hani-booking",
+    "storage_bucket": "hani-booking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642476399494:android:1a7f799dd698e1ec17ea07",
+        "android_client_info": {
+          "package_name": "com.example.hani_booking_v01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGRF4BCvydZaMjIwDgM49-Mjxq0y5-FHo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
